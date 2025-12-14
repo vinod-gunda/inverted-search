@@ -1,0 +1,6 @@
+#0;are;1;f2.txt;2;#
+#7;hii;1;f2.txt;1;#
+#7;hello;1;f2.txt;1;#
+#7;how;1;f2.txt;1;#
+#21;vinod;1;f2.txt;1;#
+#24;you;1;f2.txt;2;#
